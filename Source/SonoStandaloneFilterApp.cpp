@@ -475,7 +475,7 @@ public:
                             sonoeditor->connectWithInfo(cmdlineConnInfo, false, true);
                         }
                         else if (cmdlineArgUrl.isNotEmpty()) {
-#if JUCE_LINUX
+#if JUCE_LINUX || JUCE_WINDOWS
                             // Linux only, as this is handled through other means on other platforms
                             // handle the last arg as a connect URL
                             sonoeditor->handleURL(cmdlineArgUrl);

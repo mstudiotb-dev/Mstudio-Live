@@ -30,7 +30,7 @@ on:
 permissions:
     contents: write
     
-  jobs:
+jobs:
   build-windows:
     runs-on: windows-2022
     steps:

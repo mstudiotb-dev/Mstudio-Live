@@ -61,9 +61,9 @@ jobs:
         shell: pwsh
         run: |
           New-Item -ItemType Directory -Force -Path release/MStudioLive/Plugins/VST3 | Out-Null
-          Copy-Item build/MStudioLive_artefacts/Release/Standalone/MStudioLive.exe release/MStudioLive/
-          Copy-Item build/MStudioLive_artefacts/Release/VST3/MStudioLive.vst3 -Recurse release/MStudioLive/Plugins/VST3/
-          Copy-Item build/MStudioLive_artefacts/Release/VST3/MStudioLiveInstrument.vst3 -Recurse release/MStudioLive/Plugins/VST3/
+          Copy-Item "build/MStudioLive_artefacts/Release/Standalone/MStudio Live.exe" release/MStudioLive/MStudioLive.exe
+          Copy-Item "build/MStudioLive_artefacts/Release/VST3/MStudio Live.vst3" release/MStudioLive/Plugins/VST3/MStudioLive.vst3 -Recurse
+          Copy-Item "build/MStudioLiveInst_artefacts/Release/VST3/MStudio Live Instrument.vst3" release/MStudioLive/Plugins/VST3/MStudioLiveInstrument.vst3 -Recurse
           Copy-Item doc/README_WINDOWS.txt release/MStudioLive/README.txt
 
       - name: Build unsigned installer
